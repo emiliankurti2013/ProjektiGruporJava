@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Horizon Travel</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" class="logo" alt="Horizon Travel">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <a href="booking.html" class="reserve">Rezervo</a>
+    </header>
+
+    <main>
+
+        <h1>Kontakti</h1>
+
+        <section class="container">
+
+            <form id="contactForm">
+
+                <h2>Na shkruaj</h2>
+
+                <label for="name">Emri dhe mbiemri</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="subject">Subjekti</label>
+                <input type="text" id="subject" required>
+
+                <label for="message">Mesazhi</label>
+
+                <textarea id="message" rows="6" required></textarea>
+
+                <button type="submit">Ruaj mesazhin</button>
+
+                <p id="result"></p>
+
+            </form>
+
+            <div class="contact-info">
+
+                <img src="images/hotel.jpg" alt="Horizon Travel">
+
+                <h2>Horizon Travel</h2>
+
+                <p>Prishtinë, Kosovë</p>
+
+                <h3>Orari i punës</h3>
+
+                <p>E hënë – E premte</p>
+                <p>09:00 – 17:00</p>
+
+                <p>E shtunë</p>
+                <p>09:00 – 14:00</p>
+
+            </div>
+
+        </section>
+
+        <section class="about">
+
+            <img src="images/hero.jpg" alt="Resort">
+
+            <div>
+                <h2>Rreth nesh</h2>
+
+                <p>
+                    Horizon Travel është një agjenci turistike
+                    që ofron paketa udhëtimi, akomodim dhe
+                    organizim të pushimeve në destinacione
+                    të ndryshme të botës.
+                </p>
+
+                <p>
+                    Në platformën tonë mund të krahasoni
+                    destinacionet, hotelet dhe çmimet sipas
+                    preferencave tuaja.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="faq">
+
+            <h2>Pyetjet e shpeshta</h2>
+
+            <button onclick="showAnswer('answer1')">
+                Si mund të rezervoj?
+            </button>
+
+            <p id="answer1" hidden>
+                Zgjidh destinacionin dhe plotëso formularin e rezervimit.
+            </p>
+
+            <button onclick="showAnswer('answer2')">
+                Si mund ta anuloj rezervimin?
+            </button>
+
+            <p id="answer2" hidden>
+                Hape faqen Booking dhe kliko Anulo te rezervimet e mia.
+            </p>
+
+            <button onclick="showAnswer('answer3')">
+                Çfarë përfshihet në paketat turistike?
+            </button>
+
+            <p id="answer3" hidden>
+                Fluturimi, hoteli për pesë net dhe mëngjesi.
+            </p>
+
+        </section>
+
+        <section class="messages">
+            <h2>Mesazhet e mia</h2>
+            <div id="messageList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Horizon Travel</h3>
+        <p>© 2026 Horizon Travel</p>
+    </footer>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>
